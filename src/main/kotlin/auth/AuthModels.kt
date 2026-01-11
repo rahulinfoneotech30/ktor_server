@@ -12,3 +12,15 @@ data class LoginRequest(
 data class LoginResponse(
     val token: String
 )
+
+@kotlinx.serialization.Serializable
+data class RegisterRequest(
+    val email: String,
+    val password: String
+)
+
+@kotlinx.serialization.Serializable
+data class AuthResponse(
+    val token: String,
+    val userId: String
+)
